@@ -13,7 +13,7 @@
 This repository is used for software introduction, release distribution, usage documentation, and issue feedback. The complete source code is not publicly available for copyright reasons. You can download the Windows / macOS client from Releases.
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 ## 👋 Overview

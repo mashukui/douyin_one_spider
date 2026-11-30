@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <a href="README.md">简体中文 README</a> | <a href="README.en.md">English README</a>
+  <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
 > 🔥 抖音聚合采集软件：GUI 界面开箱即用，支持关键词作品采集、评论采集、主页作品采集、链接与 uid 转换。
