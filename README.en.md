@@ -257,4 +257,4 @@ Users are solely responsible for risks and liabilities caused by improper use.
 
 ---
 
-More collection tools (Douyin / Xiaohongshu / Weibo / PGY / YouTube): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
+More collection tools (Douyin / Xiaohongshu / Weibo / Kuaishou / YouTube): <a href="https://mgnb.pro">马哥数据采集工坊 (mgnb.pro)</a>
