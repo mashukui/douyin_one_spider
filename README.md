@@ -10,7 +10,7 @@
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-> 抖音聚合采集软件：GUI 界面开箱即用，支持关键词作品采集、评论采集、主页作品采集、链接与 uid 转换。
+> 抖音爬虫软件，支持关键词作品、评论、主页作品采集，以及视频下载和链接转换。
 > 
 > [下载最新版](https://github.com/mashukui/douyin_one_spider/releases/) | [使用演示](https://www.bilibili.com/video/BV1tkiZBiEyn/) | [产品主页](https://mashukui.github.io/douyin_one_spider/) | [开通使用](https://mgnb.pro/product/douyin)
 
