@@ -16,19 +16,6 @@ This repository is used for software introduction, release distribution, usage d
   <a href="README.md">简体中文</a> | <a href="README.en.md">English</a>
 </p>
 
-## Overview
-
-`douyin_one_spider` is a desktop GUI tool designed for Douyin data collection scenarios. It combines comment collection, creator profile video collection, and link conversion into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
-
-It is suitable for the following scenarios:
-
-| Scenario | Description |
-| --- | --- |
-| Lead generation | Collect potential leads from comments under industry, brand, or competitor-related videos |
-| Public opinion analysis | Collect keyword-related videos and comments for topic tracking and communication analysis |
-| Content research | Analyze high-quality creators, interaction data, and content topics |
-| Douyin operations | Convert profile links, Douyin IDs, uids, and video links between different formats |
-
 ## Table of Contents
 
 - [Features](#features)
@@ -43,6 +30,19 @@ It is suitable for the following scenarios:
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
 - [Get the Software](#get-the-software)
+
+## Overview
+
+`douyin_one_spider` is a desktop GUI tool designed for Douyin data collection scenarios. It combines comment collection, creator profile video collection, and link conversion into one client. Users do not need to install or configure a Python environment. Download the client, log in, and start using it.
+
+It is suitable for the following scenarios:
+
+| Scenario | Description |
+| --- | --- |
+| Lead generation | Collect potential leads from comments under industry, brand, or competitor-related videos |
+| Public opinion analysis | Collect keyword-related videos and comments for topic tracking and communication analysis |
+| Content research | Analyze high-quality creators, interaction data, and content topics |
+| Douyin operations | Convert profile links, Douyin IDs, uids, and video links between different formats |
 
 ## Features
 
