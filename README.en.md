@@ -16,12 +16,9 @@
 
 - [Features](#features)
 - [Quick Start](#quick-start)
-- [Supported Platforms](#supported-platforms)
 - [Screenshots](#screenshots)
 - [Output Fields](#output-fields)
-- [Technical Notes](#technical-notes)
-- [Pricing](#pricing)
-- [License and Activation Rules](#license-and-activation-rules)
+- [Pricing and License](#pricing-and-license)
 - [Changelog](#changelog)
 - [FAQ](#faq)
 - [Compliance Statement](#%EF%B8%8F-compliance-statement)
@@ -51,17 +48,31 @@ It is suitable for the following scenarios:
 | Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
 | Runtime logs | Record runtime logs for troubleshooting | `logs` files |
 
+### Technical Notes
+
+The software is developed in Python. Core modules include:
+
+| Module | Purpose |
+| --- | --- |
+| tkinter | GUI interface |
+| browser automation | Data reading via system browser |
+| json | Response parsing |
+| pandas | CSV export |
+| logging | Runtime logging |
+
+The software collects data through the user's system browser (manual cookie configuration is no longer needed since v1.8a2). During collection, results are saved by page by default. The request interval is usually about 1-2 seconds, which helps control the collection pace and reduce data loss caused by unexpected interruptions.
+
 ## Quick Start
 
 1. Open [Releases](https://github.com/mashukui/douyin_one_spider/releases/) and download the latest version.
 2. Extract the package and run the client for your operating system.
 3. Use the built-in cookie helper to configure your cookie.
-4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing)).
+4. Log in to the software account (no account yet? [Day pass from 29 CNY, instant activation](#pricing-and-license)).
 5. Select a collection module and enter a keyword, video link, or profile link.
 6. Click "Start" and wait for the collection task to finish.
 7. Check the CSV files, downloaded videos, and log files in the software directory.
 
-## Supported Platforms
+### Supported Platforms
 
 | Platform | Support |
 | --- | --- |
@@ -158,21 +169,7 @@ Page, author nickname, uid, sec_uid, author link, author followers, video title,
 
 </details>
 
-## Technical Notes
-
-The software is developed in Python. Core modules include:
-
-| Module | Purpose |
-| --- | --- |
-| tkinter | GUI interface |
-| browser automation | Data reading via system browser |
-| json | Response parsing |
-| pandas | CSV export |
-| logging | Runtime logging |
-
-The software collects data through the user's system browser (manual cookie configuration is no longer needed since v1.8a2). During collection, results are saved by page by default. The request interval is usually about 1-2 seconds, which helps control the collection pace and reduce data loss caused by unexpected interruptions.
-
-## Pricing
+## Pricing and License
 
 | Plan | Duration | Price | Recommended Usage |
 | --- | --- | --- | --- |
@@ -183,7 +180,7 @@ The software collects data through the user's system browser (manual cookie conf
 
 Purchase page: [https://mgnb.pro/product/douyin](https://mgnb.pro/product/douyin)
 
-## License and Activation Rules
+### License and Activation Rules
 
 - The software uses account and password login (a phone number and password are provided after purchase). One account can only be used on one computer.
 - Only one software instance is allowed on a single computer. Multiple concurrent instances are not supported.
