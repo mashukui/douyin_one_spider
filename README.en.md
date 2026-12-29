@@ -43,9 +43,8 @@ It is suitable for the following scenarios:
 | --- | --- | --- |
 | Keyword video collection | Search Douyin videos by keyword and collect basic video data | CSV |
 | Comment collection | Collect comments from keyword search results or specified video links; supports filtering comments by date | CSV |
-| Captcha sound alert | Plays a sound alert when a verification prompt appears | - |
 | Creator profile video collection | Collect video lists from creator profile links; supports filtering pinned videos | CSV, video files |
-| Link and uid conversion | Convert between profile links, Douyin IDs, uids, and video links | GUI result |
+| Link and uid conversion | Convert between profile links, Douyin IDs, uids, and video links | CSV |
 | Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
 | Runtime logs | Record runtime logs for troubleshooting | `logs` files |
 
