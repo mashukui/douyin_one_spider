@@ -42,8 +42,9 @@ It is suitable for the following scenarios:
 | Feature | Description | Output |
 | --- | --- | --- |
 | Keyword video collection | Search Douyin videos by keyword and collect basic video data | CSV |
-| Comment collection | Collect comments from keyword search results or specified video links | CSV |
-| Creator profile video collection | Collect video lists from creator profile links | CSV, video files |
+| Comment collection | Collect comments from keyword search results or specified video links; supports filtering comments by date | CSV |
+| Captcha sound alert | Plays a sound alert when a verification prompt appears | - |
+| Creator profile video collection | Collect video lists from creator profile links; supports filtering pinned videos | CSV, video files |
 | Link and uid conversion | Convert between profile links, Douyin IDs, uids, and video links | GUI result |
 | Incremental saving | Save data to CSV after each page to reduce data loss caused by interruptions | CSV |
 | Runtime logs | Record runtime logs for troubleshooting | `logs` files |
@@ -190,6 +191,7 @@ Purchase page: [https://mgnb.pro/product/douyin](https://mgnb.pro/product/douyin
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.9.2 | 2026-12-29 | Added comment date filter; added pinned-video filter; added captcha sound alert; fixed search-video overlay and profile-video collection issues |
 | v1.9 | 2026-10-07 | Fixed the Argus issue in profile video collection; improved macOS startup |
 | v1.8a5 | 2026-09-06 | Added retry mechanism for profile video collection; fixed black screen in ID-to-profile-link conversion; improved prompts |
 | v1.8a2 | 2026-08-31 | Removed manual cookie configuration — cookies are now read automatically via the system browser; reduced client size |
